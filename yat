@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>WA Popup</title>
+
+<!-- CSS WA WIDGET -->
+<link rel="stylesheet" href="wa.css">
+
+</head>
+<body>
+
+<div id="wa" class="wa__widget_container">
+
+  <div class="wa__btn_popup wa__active" style="right:30px; bottom:30px;">
+    <div class="wa__btn_popup_txt">
+      <span>Respon sepantas 1 minit! <strong>FREE QUOTATION!</strong></span>
+    </div>
+    <div class="wa__btn_popup_icon" style="background: rgb(45, 183, 66);"></div>
+  </div>
+
+  <div class="wa__popup_chat_box wa__pending wa__active wa__lauch" style="right:30px; bottom:102px;">
+
+    <div class="wa__popup_heading" style="background: rgb(45, 183, 66);">
+      <div class="wa__popup_title">CHAT SUPPORT</div>
+      <div class="wa__popup_intro">
+        DAPATKAN QUOTATION ANDA SEGERA SETELAH BAGI DETAILS DALAM 3 MINIT!
+      </div>
+    </div>
+
+    <div class="wa__popup_content wa__popup_content_left">
+
+      <div class="wa__popup_notice">
+        TEAM KAMI AKAN MELAYANI ANDA SEPANTAS 1 MINIT.
+      </div>
+
+      <div class="wa__popup_content_list">
+
+        <div class="wa__popup_content_item">
+          <a target="_blank"
+             href="https://wa.me/60177536976?text=Hai. Boleh bantu sy untuk trip Semporna mengikut tarikh dan bajet saya?"
+             class="wa__stt wa__stt_online">
+
+            <div class="wa__popup_avatar">
+              <div class="wa__cs_img_wrap"
+                   style="background:url('https://bluestartraveltour.com/wp-content/uploads/2025/05/avatar-raja.png') center/cover no-repeat;">
+              </div>
+            </div>
+
+            <div class="wa__popup_txt">
+              <div class="wa__member_name">SEMPORNA SUPPORT</div>
+              <div class="wa__member_duty">AGENT: YATI</div>
+            </div>
+
+          </a>
+        </div>
+
+        <div class="wa__popup_content_item">
+          <a target="_blank"
+             href="https://wa.me/60177536976?text=Hai. Boleh bantu sy untuk trip Pulau Perhentian mengikut tarikh dan bajet saya?"
+             class="wa__stt wa__stt_online">
+
+            <div class="wa__popup_avatar">
+              <div class="wa__cs_img_wrap"
+                   style="background:url('https://bluestartraveltour.com/wp-content/uploads/2025/05/avatar-raja.png') center/cover no-repeat;">
+              </div>
+            </div>
+
+            <div class="wa__popup_txt">
+              <div class="wa__member_name">PERHENTIAN SUPPORT</div>
+              <div class="wa__member_duty">AGENT: YATI</div>
+            </div>
+
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- JS WA WIDGET -->
+<script src="wa.js"></script>
+
+</body>
+</html>
